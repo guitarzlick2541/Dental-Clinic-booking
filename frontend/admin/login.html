@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบ - Dental Care Clinic Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #334155 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background:
+                radial-gradient(circle at 20% 20%, rgba(74, 144, 164, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 80%, rgba(127, 176, 105, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(245, 158, 11, 0.05) 0%, transparent 50%);
+            animation: float 12s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(2deg);
+            }
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 420px;
+            padding: var(--spacing-4);
+            position: relative;
+            z-index: 1;
+        }
+
+        .login-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: var(--radius-2xl);
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
+            padding: var(--spacing-8);
+            animation: fadeInUp 0.6s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .login-logo {
+            text-align: center;
+            margin-bottom: var(--spacing-8);
+        }
+
+        .login-logo .icon-wrapper {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto var(--spacing-4);
+            background: linear-gradient(135deg, #4A90A4 0%, #2DD4BF 100%);
+            border-radius: var(--radius-2xl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(74, 144, 164, 0.4);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .login-logo svg {
+            width: 40px;
+            height: 40px;
+            color: white;
+        }
+
+        .login-logo h1 {
+            font-size: var(--font-size-2xl);
+            margin-bottom: var(--spacing-2);
+            background: linear-gradient(135deg, #4A90A4 0%, #2DD4BF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .login-logo p {
+            color: var(--gray-500);
+            font-size: var(--font-size-sm);
+        }
+
+        .form-input {
+            background: var(--gray-50);
+            border: 2px solid var(--gray-200);
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus {
+            background: var(--white);
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(74, 144, 164, 0.15);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #4A90A4 0%, #2DD4BF 100%);
+            border: none;
+            padding: var(--spacing-4);
+            font-size: var(--font-size-base);
+            font-weight: 600;
+            box-shadow: 0 8px 25px rgba(74, 144, 164, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(74, 144, 164, 0.5);
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            margin: var(--spacing-6) 0;
+            color: var(--gray-400);
+            font-size: var(--font-size-sm);
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--gray-200);
+        }
+
+        .divider span {
+            padding: 0 var(--spacing-4);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-2);
+            color: var(--gray-500);
+            font-size: var(--font-size-sm);
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: var(--primary);
+            transform: translateX(-5px);
+        }
+
+        .floating-shapes {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .shape {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 50%;
+        }
+
+        .shape-1 {
+            width: 300px;
+            height: 300px;
+            top: -100px;
+            right: -100px;
+        }
+
+        .shape-2 {
+            width: 200px;
+            height: 200px;
+            bottom: -50px;
+            left: -50px;
+        }
+
+        .shape-3 {
+            width: 150px;
+            height: 150px;
+            top: 50%;
+            left: 10%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-logo">
+                <div class="icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M12 2c-1.7 0-3 1.2-3.4 2.9-.3 1.1-1 2.1-2.1 2.6C5.1 8.2 4 9.7 4 11.5c0 1.5.8 2.8 2 3.6-.7 1.3-1 2.8-1 4.4 0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5c0-.9 0-2 .8-2.8.5-.5 1.2-.7 1.7-.7s1.2.2 1.7.7c.8.8.8 1.9.8 2.8 0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5c0-1.6-.3-3.1-1-4.4 1.2-.8 2-2.1 2-3.6 0-1.8-1.1-3.3-2.5-4-.1-.5-.8-1.5-2.1-2.6C15 3.2 13.7 2 12 2Z">
+                        </path>
+                    </svg>
+                </div>
+                <h1>Dental Care Clinic</h1>
+                <p>ระบบจัดการนัดหมายสำหรับผู้ดูแล</p>
+            </div>
+
+            <div id="alert-container"></div>
+
+            <form id="login-form">
+                <div class="form-group">
+                    <label class="form-label">📧 อีเมล</label>
+                    <input type="email" class="form-input" id="email" placeholder="admin@clinic.com" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">🔒 รหัสผ่าน</label>
+                    <input type="password" class="form-input" id="password" placeholder="•••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" id="login-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+                        <polyline points="10 17 15 12 10 7" />
+                        <line x1="15" y1="12" x2="3" y2="12" />
+                    </svg>
+                    เข้าสู่ระบบ
+                </button>
+            </form>
+
+            <div class="divider">
+                <span>หรือ</span>
+            </div>
+
+            <div class="text-center">
+                <a href="/" class="back-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="m15 18-6-6 6-6" />
+                    </svg>
+                    กลับหน้าหลัก
+                </a>
+            </div>
+        </div>
+
+        <p style="text-align: center; color: rgba(255,255,255,0.4); font-size: 0.75rem; margin-top: var(--spacing-6);">
+            © 2024 Dental Care Clinic. Admin Portal.
+        </p>
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script>
+        // Check if already logged in
+        const token = localStorage.getItem('token');
+        if (token) {
+            window.location.href = 'dashboard.html';
+        }
+
+        // Handle login form
+        document.getElementById('login-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const loginBtn = document.getElementById('login-btn');
+
+            loginBtn.disabled = true;
+            loginBtn.innerHTML = '<div class="spinner" style="width: 20px; height: 20px; margin: 0 auto;"></div>';
+
+            try {
+                const response = await api.auth.login(email, password);
+                localStorage.setItem('token', response.token);
+                localStorage.setItem('user', JSON.stringify(response.user));
+                window.location.href = 'dashboard.html';
+            } catch (error) {
+                showAlert(error.message || 'อีเมลหรือรหัสผ่านไม่ถูกต้อง', 'error');
+                loginBtn.disabled = false;
+                loginBtn.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/>
+                </svg> เข้าสู่ระบบ`;
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="จองนัดหมายคลินิกทันตกรรม - ระบบจองคิวออนไลน์ง่าย สะดวก รวดเร็ว">
+  <title>Dental Care Clinic - จองนัดหมายออนไลน์</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <a href="/" class="logo">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M12 2c-1.7 0-3 1.2-3.4 2.9-.3 1.1-1 2.1-2.1 2.6C5.1 8.2 4 9.7 4 11.5c0 1.5.8 2.8 2 3.6-.7 1.3-1 2.8-1 4.4 0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5c0-.9 0-2 .8-2.8.5-.5 1.2-.7 1.7-.7s1.2.2 1.7.7c.8.8.8 1.9.8 2.8 0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5c0-1.6-.3-3.1-1-4.4 1.2-.8 2-2.1 2-3.6 0-1.8-1.1-3.3-2.5-4-.1-.5-.8-1.5-2.1-2.6C15 3.2 13.7 2 12 2Z">
+            </path>
+          </svg>
+          Dental Care Clinic
+        </a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="/" class="active">หน้าหลัก</a></li>
+            <li><a href="#services">บริการ</a></li>
+            <li><a href="#booking">จองคิว</a></li>
+            <li><a href="history.html">ประวัติการนัดหมาย</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div
+        style="display: inline-flex; align-items: center; gap: 12px; background: rgba(255,255,255,0.15); padding: 8px 20px; border-radius: 50px; margin-bottom: 24px; backdrop-filter: blur(10px);">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        </svg>
+        <span style="font-size: 0.875rem; font-weight: 500;">✨ ได้รับความไว้วางใจจากผู้ป่วยกว่า 10,000+ ราย</span>
+      </div>
+      <h1>🦷 จองนัดหมายทันตกรรม<br><span
+          style="background: linear-gradient(135deg, #FCD34D 0%, #F59E0B 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">ออนไลน์
+          24 ชั่วโมง</span></h1>
+      <p>ระบบจองคิวออนไลน์ที่สะดวก รวดเร็ว
+        เลือกวันและเวลาที่คุณสะดวก<br>พร้อมทีมทันตแพทย์ผู้เชี่ยวชาญที่พร้อมดูแลรอยยิ้มของคุณ</p>
+      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+        <a href="#booking" class="btn btn-lg"
+          style="background: var(--white); color: var(--primary); box-shadow: 0 8px 30px rgba(0,0,0,0.2);">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          จองนัดหมายเลย
+        </a>
+        <a href="#services" class="btn btn-lg"
+          style="background: transparent; border: 2px solid rgba(255,255,255,0.5); color: var(--white);">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          ดูบริการของเรา
+        </a>
+      </div>
+      <div style="display: flex; gap: 32px; justify-content: center; margin-top: 40px; flex-wrap: wrap;">
+        <div style="text-align: center;">
+          <div style="font-size: 2rem; font-weight: 800;">15+</div>
+          <div style="font-size: 0.875rem; opacity: 0.8;">ปีประสบการณ์</div>
+        </div>
+        <div style="text-align: center;">
+          <div style="font-size: 2rem; font-weight: 800;">10,000+</div>
+          <div style="font-size: 0.875rem; opacity: 0.8;">ผู้ป่วยไว้วางใจ</div>
+        </div>
+        <div style="text-align: center;">
+          <div style="font-size: 2rem; font-weight: 800;">⭐ 4.9</div>
+          <div style="font-size: 0.875rem; opacity: 0.8;">คะแนนรีวิว</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alert Container -->
+  <div id="alert-container" class="container mt-4"></div>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>บริการของเรา</h2>
+        <p>เราให้บริการทันตกรรมครบวงจร ด้วยอุปกรณ์ที่ทันสมัยและทีมแพทย์ผู้เชี่ยวชาญ</p>
+      </div>
+      <div id="services-list" class="grid grid-4">
+        <!-- Services will be loaded here -->
+        <div class="loading">
+          <div class="spinner"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dentists Section -->
+  <section id="dentists" class="section" style="background: var(--white);">
+    <div class="container">
+      <div class="section-title">
+        <h2>ทันตแพทย์ของเรา</h2>
+        <p>ทีมทันตแพทย์ผู้เชี่ยวชาญที่พร้อมดูแลสุขภาพช่องปากของคุณ</p>
+      </div>
+      <div id="dentists-list" class="grid grid-2">
+        <!-- Dentists will be loaded here -->
+        <div class="loading">
+          <div class="spinner"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking" class="section">
+    <div class="container container-lg">
+      <div class="section-title">
+        <h2>จองนัดหมาย</h2>
+        <p>เลือกบริการและทันตแพทย์ที่คุณต้องการ แล้วจองเวลาที่สะดวก</p>
+      </div>
+
+      <div class="booking-wizard">
+        <!-- Wizard Steps Header -->
+        <div class="wizard-header">
+          <div class="wizard-steps">
+            <div class="wizard-step active" id="step-indicator-1">
+              <span class="wizard-step-number">1</span>
+              <span>เลือกบริการ</span>
+            </div>
+            <div class="wizard-step" id="step-indicator-2">
+              <span class="wizard-step-number">2</span>
+              <span>เลือกทันตแพทย์</span>
+            </div>
+            <div class="wizard-step" id="step-indicator-3">
+              <span class="wizard-step-number">3</span>
+              <span>เลือกวันเวลา</span>
+            </div>
+            <div class="wizard-step" id="step-indicator-4">
+              <span class="wizard-step-number">4</span>
+              <span>ข้อมูลผู้นัดหมาย</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wizard Content -->
+        <div class="wizard-content">
+          <!-- Step 1: Select Service -->
+          <div id="step-1" class="wizard-step-content">
+            <h3>เลือกบริการที่ต้องการ</h3>
+            <p class="text-muted mb-6">เลือกบริการทันตกรรมที่คุณต้องการ</p>
+            <div id="booking-services" class="selection-grid">
+              <!-- Services will be loaded here -->
+            </div>
+          </div>
+
+          <!-- Step 2: Select Dentist -->
+          <div id="step-2" class="wizard-step-content hidden">
+            <h3>เลือกทันตแพทย์</h3>
+            <p class="text-muted mb-6">เลือกทันตแพทย์ที่คุณต้องการนัดพบ</p>
+            <div id="booking-dentists" class="selection-grid">
+              <!-- Dentists will be loaded here -->
+            </div>
+          </div>
+
+          <!-- Step 3: Select Date & Time -->
+          <div id="step-3" class="wizard-step-content hidden">
+            <h3>เลือกวันและเวลา</h3>
+            <p class="text-muted mb-6">เลือกวันและเวลาที่คุณสะดวก</p>
+            <div class="flex gap-6" style="flex-wrap: wrap;">
+              <div class="date-picker-container">
+                <div class="date-picker-header">
+                  <button class="date-picker-nav" id="prev-month">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m15 18-6-6 6-6"></path>
+                    </svg>
+                  </button>
+                  <h4 id="current-month">กุมภาพันธ์ 2567</h4>
+                  <button class="date-picker-nav" id="next-month">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m9 18 6-6-6-6"></path>
+                    </svg>
+                  </button>
+                </div>
+                <div class="date-picker-grid" id="calendar-grid">
+                  <!-- Calendar will be rendered here -->
+                </div>
+              </div>
+              <div style="flex: 1; min-width: 300px;">
+                <h4 class="mb-4">เวลาว่าง</h4>
+                <div id="time-slots" class="time-slots-grid">
+                  <p class="text-muted">กรุณาเลือกวันที่ก่อน</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4: Patient Info -->
+          <div id="step-4" class="wizard-step-content hidden">
+            <h3>กรอกข้อมูลผู้นัดหมาย</h3>
+            <p class="text-muted mb-6">กรอกข้อมูลของคุณเพื่อยืนยันการนัดหมาย</p>
+
+            <div class="card" style="max-width: 500px;">
+              <div class="card-body">
+                <form id="booking-form">
+                  <div class="form-group">
+                    <label class="form-label">ชื่อ *</label>
+                    <input type="text" class="form-input" id="patient-firstname" placeholder="กรอกชื่อ" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">นามสกุล *</label>
+                    <input type="text" class="form-input" id="patient-lastname" placeholder="กรอกนามสกุล" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">เบอร์โทรศัพท์ *</label>
+                    <input type="tel" class="form-input" id="patient-phone" placeholder="0XX-XXX-XXXX" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">อีเมล</label>
+                    <input type="email" class="form-input" id="patient-email" placeholder="email@example.com">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">หมายเหตุเพิ่มเติม</label>
+                    <textarea class="form-textarea" id="patient-notes"
+                      placeholder="ระบุอาการหรือข้อมูลเพิ่มเติม (ถ้ามี)"></textarea>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- Booking Summary -->
+            <div class="card mt-6" style="max-width: 500px;">
+              <div class="card-header">
+                <h4>สรุปการนัดหมาย</h4>
+              </div>
+              <div class="card-body" id="booking-summary">
+                <!-- Summary will be rendered here -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Success Message -->
+          <div id="step-success" class="wizard-step-content hidden text-center">
+            <div style="padding: 40px 0;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none"
+                stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              <h2 class="mt-6" style="color: var(--secondary);">จองนัดหมายสำเร็จ!</h2>
+              <p class="text-muted mt-4">ขอบคุณที่ใช้บริการ
+                การนัดหมายของคุณอยู่ระหว่างรอการยืนยันจากคลินิก<br>เราจะติดต่อกลับเพื่อยืนยันการนัดหมายเร็วๆ นี้</p>
+              <div id="success-details" class="mt-6">
+                <!-- Booking details will be shown here -->
+              </div>
+              <div class="mt-8">
+                <a href="history.html" class="btn btn-primary">ดูประวัติการนัดหมาย</a>
+                <button onclick="resetBooking()" class="btn btn-secondary ml-4">จองใหม่อีกครั้ง</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wizard Footer -->
+        <div class="wizard-footer" id="wizard-footer">
+          <button class="btn btn-secondary" id="prev-btn" disabled>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m15 18-6-6 6-6"></path>
+            </svg>
+            ย้อนกลับ
+          </button>
+          <button class="btn btn-primary" id="next-btn" disabled>
+            ถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <p>&copy; 2024 Dental Care Clinic. All rights reserved.</p>
+        </div>
+        <div>
+          <a href="admin/login.html">สำหรับผู้ดูแลระบบ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+
+</html>
